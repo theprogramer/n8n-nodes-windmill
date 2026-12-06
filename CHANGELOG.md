@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- CI: actions bumped to Node 24 compatible versions; CI can be run manually.
+- First public release.
+
 ## 0.1.0
 
 ### Features
