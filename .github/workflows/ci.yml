@@ -4,7 +4,8 @@ on:
   pull_request:
   push:
     branches:
-      - main
+      - master
+      - develop
 
 # Cancel in-progress runs for the same branch/PR to avoid wasting CI minutes.
 concurrency:
@@ -29,6 +30,12 @@ jobs:
 
       - name: Run lint
         run: 'npm run lint'
+
+      - name: Typecheck
+        run: 'npm run typecheck'
+
+      - name: Run tests
+        run: 'npm test'
 
       - name: Run build
         run: 'npm run build'
