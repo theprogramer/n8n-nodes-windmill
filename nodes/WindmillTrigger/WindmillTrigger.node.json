@@ -1,0 +1,14 @@
+{
+	"node": "n8n-nodes-windmill.windmillTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/theprogramer/n8n-nodes-windmill#credentials" }
+		],
+		"primaryDocumentation": [
+			{ "url": "https://github.com/theprogramer/n8n-nodes-windmill#readme" }
+		]
+	}
+}
