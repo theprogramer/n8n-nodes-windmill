@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-windmill",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "n8n community nodes for Windmill: run scripts and flows, read workspace data and receive Windmill webhooks",
 	"license": "MIT",
 	"homepage": "https://github.com/theprogramer/n8n-nodes-windmill#readme",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- First release published from GitHub Actions with npm provenance (trusted publishing).
+
 ## 0.1.1
 
 - CI: actions bumped to Node 24 compatible versions; CI can be run manually.
